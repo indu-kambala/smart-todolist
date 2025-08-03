@@ -1,3 +1,8 @@
+<img width="1908" height="993" alt="Screenshot 2025-08-03 045804" src="https://github.com/user-attachments/assets/f28c5984-b0a3-4794-878c-841775084530" />
+<img width="1919" height="996" alt="Screenshot 2025-08-03 050023" src="https://github.com/user-attachments/assets/b83a8126-3f95-43a8-bd4f-3d0d8af15a8e" />
+
+
+
 # Smart Todo App 📝
 
 A modern, feature-rich to-do list application built with vanilla HTML, CSS, and JavaScript. Perfect for organizing your daily tasks with an intuitive and beautiful interface.
@@ -79,7 +84,7 @@ smart-todo-app/
 #### Filtering
 - Filter by priority (All, High, Medium, Low)
 - Filter by date (All, Today, Tomorrow, Overdue)
-- Real-time filtering with instant results
+- Real-time filtering with instant result
 
 ## 🛠️ Technical Details
 
